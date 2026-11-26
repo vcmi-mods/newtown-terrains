@@ -101,5 +101,6 @@
 	"mod.stardustterrain.name": "Hvězdný prach",
 	"mod.stardustterrain.description": "Snová země pod hvězdným světlem se zářícími řekami, podivnými houbami, nebeským prachem a tichými arkánními divy.",
 	"mod.terraceland.name": "Terasa",
-	"mod.terraceland.description": "Poklidná terasovitá krajina sakur, bambusu, čistých jezer, tesaných útesů a východních zahradních cest."
+	"mod.terraceland.description": "Poklidná terasovitá krajina sakur, bambusu, čistých jezer, tesaných útesů a východních zahradních cest.",
+	"object.newtown-terrains.heatherthicket.heaThiWaterfalls.name": "Vodopády"
 }
