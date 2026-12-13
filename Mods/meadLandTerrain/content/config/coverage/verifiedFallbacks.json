@@ -1,16 +1,16 @@
 {
-	"core:waterWheel": {
-		"types": {
-			"waterWheel": {
-				"templates": {
-					"ntqa09cMeadLandWaterWheel": {
-						"animation": "AVMwwhl0.def",
-						"mask": [
+	"core:waterWheel" : {
+		"types" : {
+			"waterWheel" : {
+				"templates" : {
+					"ntqa09cMeadLandWaterWheel" : {
+						"animation" : "AVMwwhl0.def",
+						"mask" : [
 							"VVV",
 							"BBB",
 							"BBA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"meadLand"
 						]
 					}
@@ -18,17 +18,17 @@
 			}
 		}
 	},
-	"core:stables": {
-		"types": {
-			"stables": {
-				"templates": {
-					"ntMeadLandStablesFallback": {
-						"animation": "AVXstbl0.def",
-						"mask": [
+	"core:stables" : {
+		"types" : {
+			"stables" : {
+				"templates" : {
+					"ntMeadLandStablesFallback" : {
+						"animation" : "AVXstbl0.def",
+						"mask" : [
 							"VVV",
 							"VBA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"meadLand"
 						]
 					}
@@ -36,17 +36,17 @@
 			}
 		}
 	},
-	"core:mysticalGarden": {
-		"types": {
-			"mysticalGarden": {
-				"templates": {
-					"ntMeadLandMysticalGardenFallback": {
-						"animation": "AVTmyst0.def",
-						"mask": [
+	"core:mysticalGarden" : {
+		"types" : {
+			"mysticalGarden" : {
+				"templates" : {
+					"ntMeadLandMysticalGardenFallback" : {
+						"animation" : "AVTmyst0.def",
+						"mask" : [
 							"VVV",
 							"BAB"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"meadLand"
 						]
 					}
@@ -54,17 +54,17 @@
 			}
 		}
 	},
-	"core:fountainOfFortune": {
-		"types": {
-			"fountainOfFortune": {
-				"templates": {
-					"ntMeadLandFountainOfFortuneFallback": {
-						"animation": "AVSfntn0.def",
-						"mask": [
+	"core:fountainOfFortune" : {
+		"types" : {
+			"fountainOfFortune" : {
+				"templates" : {
+					"ntMeadLandFountainOfFortuneFallback" : {
+						"animation" : "AVSfntn0.def",
+						"mask" : [
 							"VV",
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"meadLand"
 						]
 					}
@@ -72,17 +72,17 @@
 			}
 		}
 	},
-	"core:magicWell": {
-		"types": {
-			"magicWell": {
-				"templates": {
-					"ntMeadLandMagicWellFallback": {
-						"animation": "AVXwelg0.def",
-						"mask": [
+	"core:magicWell" : {
+		"types" : {
+			"magicWell" : {
+				"templates" : {
+					"ntMeadLandMagicWellFallback" : {
+						"animation" : "AVXwelg0.def",
+						"mask" : [
 							"VV",
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"meadLand"
 						]
 					}

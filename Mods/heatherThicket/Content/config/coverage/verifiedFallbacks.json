@@ -1,15 +1,15 @@
 {
-	"core:magicWell": {
-		"types": {
-			"magicWell": {
-				"templates": {
-					"ntHeatherThicketMagicWellFallback": {
-						"animation": "AVXwelg0.def",
-						"mask": [
+	"core:magicWell" : {
+		"types" : {
+			"magicWell" : {
+				"templates" : {
+					"ntHeatherThicketMagicWellFallback" : {
+						"animation" : "AVXwelg0.def",
+						"mask" : [
 							"VV",
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"heatherThicket"
 						]
 					}
@@ -17,18 +17,18 @@
 			}
 		}
 	},
-	"core:magicSpring": {
-		"types": {
-			"magicSpring": {
-				"templates": {
-					"ntHeatherThicketMagicSpringFallback": {
-						"animation": "AVXmags0.def",
-						"mask": [
+	"core:magicSpring" : {
+		"types" : {
+			"magicSpring" : {
+				"templates" : {
+					"ntHeatherThicketMagicSpringFallback" : {
+						"animation" : "AVXmags0.def",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VAA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"heatherThicket"
 						]
 					}
@@ -36,17 +36,17 @@
 			}
 		}
 	},
-	"core:gardenOfRevelation": {
-		"types": {
-			"gardenOfRevelation": {
-				"templates": {
-					"ntqa09cHeatherThicketGardenOfRevelation": {
-						"animation": "AVSgrdn0.def",
-						"mask": [
+	"core:gardenOfRevelation" : {
+		"types" : {
+			"gardenOfRevelation" : {
+				"templates" : {
+					"ntqa09cHeatherThicketGardenOfRevelation" : {
+						"animation" : "AVSgrdn0.def",
+						"mask" : [
 							"VV",
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"heatherThicket"
 						]
 					}
@@ -54,17 +54,17 @@
 			}
 		}
 	},
-	"core:faerieRing": {
-		"types": {
-			"faerieRing": {
-				"templates": {
-					"ntqa09cHeatherThicketFaerieRing": {
-						"animation": "AVSring0.def",
-						"mask": [
+	"core:faerieRing" : {
+		"types" : {
+			"faerieRing" : {
+				"templates" : {
+					"ntqa09cHeatherThicketFaerieRing" : {
+						"animation" : "AVSring0.def",
+						"mask" : [
 							"VVV",
 							"VAB"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"heatherThicket"
 						]
 					}
@@ -72,18 +72,18 @@
 			}
 		}
 	},
-	"core:fountainOfYouth": {
-		"types": {
-			"fountainOfYouth": {
-				"templates": {
-					"ntHeatherThicketFountainOfYouthFallback": {
-						"animation": "AVXfyth0.def",
-						"mask": [
+	"core:fountainOfYouth" : {
+		"types" : {
+			"fountainOfYouth" : {
+				"templates" : {
+					"ntHeatherThicketFountainOfYouthFallback" : {
+						"animation" : "AVXfyth0.def",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VBA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"heatherThicket"
 						]
 					}
@@ -91,16 +91,16 @@
 			}
 		}
 	},
-	"core:sign": {
-		"types": {
-			"object": {
-				"templates": {
-					"ntHeatherThicketSignFallback": {
-						"animation": "AVXsndg0.def",
-						"mask": [
+	"core:sign" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"ntHeatherThicketSignFallback" : {
+						"animation" : "AVXsndg0.def",
+						"mask" : [
 							"A"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"heatherThicket"
 						]
 					}

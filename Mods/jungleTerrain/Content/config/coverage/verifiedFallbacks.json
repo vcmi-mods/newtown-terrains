@@ -1,16 +1,16 @@
 {
-	"core:treeOfKnowledge": {
-		"types": {
-			"treeOfKnowledge": {
-				"templates": {
-					"ntJungleTreeOfKnowledgeFallback": {
-						"animation": "AVXtrek0.def",
-						"mask": [
+	"core:treeOfKnowledge" : {
+		"types" : {
+			"treeOfKnowledge" : {
+				"templates" : {
+					"ntJungleTreeOfKnowledgeFallback" : {
+						"animation" : "AVXtrek0.def",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VAV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"jungle"
 						]
 					}
@@ -18,17 +18,17 @@
 			}
 		}
 	},
-	"core:mysticalGarden": {
-		"types": {
-			"mysticalGarden": {
-				"templates": {
-					"ntJungleMysticalGardenFallback": {
-						"animation": "AVTmyst0.def",
-						"mask": [
+	"core:mysticalGarden" : {
+		"types" : {
+			"mysticalGarden" : {
+				"templates" : {
+					"ntJungleMysticalGardenFallback" : {
+						"animation" : "AVTmyst0.def",
+						"mask" : [
 							"VVV",
 							"BAB"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"jungle"
 						]
 					}
@@ -36,17 +36,17 @@
 			}
 		}
 	},
-	"core:magicWell": {
-		"types": {
-			"magicWell": {
-				"templates": {
-					"ntJungleMagicWellFallback": {
-						"animation": "AVXwelg0.def",
-						"mask": [
+	"core:magicWell" : {
+		"types" : {
+			"magicWell" : {
+				"templates" : {
+					"ntJungleMagicWellFallback" : {
+						"animation" : "AVXwelg0.def",
+						"mask" : [
 							"VV",
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"jungle"
 						]
 					}

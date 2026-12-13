@@ -1,15 +1,15 @@
 {
-	"core:magicWell": {
-		"types": {
-			"magicWell": {
-				"templates": {
-					"ntqa09cStardustMagicWell": {
-						"animation": "AVXwelr0.def",
-						"mask": [
+	"core:magicWell" : {
+		"types" : {
+			"magicWell" : {
+				"templates" : {
+					"ntqa09cStardustMagicWell" : {
+						"animation" : "AVXwelr0.def",
+						"mask" : [
 							"VV",
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"stardust"
 						]
 					}
@@ -17,18 +17,18 @@
 			}
 		}
 	},
-	"core:magicSpring": {
-		"types": {
-			"magicSpring": {
-				"templates": {
-					"ntStardustMagicSpringFallback": {
-						"animation": "AVXmags0.def",
-						"mask": [
+	"core:magicSpring" : {
+		"types" : {
+			"magicSpring" : {
+				"templates" : {
+					"ntStardustMagicSpringFallback" : {
+						"animation" : "AVXmags0.def",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VAA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"stardust"
 						]
 					}
@@ -36,17 +36,17 @@
 			}
 		}
 	},
-	"core:abandonedMine": {
-		"types": {
-			"mine": {
-				"templates": {
-					"ntStardustAbandonedMineFallback": {
-						"animation": "AVXamSu.def",
-						"mask": [
+	"core:abandonedMine" : {
+		"types" : {
+			"mine" : {
+				"templates" : {
+					"ntStardustAbandonedMineFallback" : {
+						"animation" : "AVXamSu.def",
+						"mask" : [
 							"VVVV",
 							"VBAB"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"stardust"
 						]
 					}

@@ -1,15 +1,15 @@
 {
-	"core:magicWell": {
-		"types": {
-			"magicWell": {
-				"templates": {
-					"ntIcelandsMagicWellFallback": {
-						"animation": "AVXwlsn0.def",
-						"mask": [
+	"core:magicWell" : {
+		"types" : {
+			"magicWell" : {
+				"templates" : {
+					"ntIcelandsMagicWellFallback" : {
+						"animation" : "AVXwlsn0.def",
+						"mask" : [
 							"VV",
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"icelands"
 						]
 					}
@@ -17,17 +17,17 @@
 			}
 		}
 	},
-	"core:leanTo": {
-		"types": {
-			"leanTo": {
-				"templates": {
-					"ntIcelandsLeanToFallback": {
-						"animation": "AVMlean0.def",
-						"mask": [
+	"core:leanTo" : {
+		"types" : {
+			"leanTo" : {
+				"templates" : {
+					"ntIcelandsLeanToFallback" : {
+						"animation" : "AVMlean0.def",
+						"mask" : [
 							"VV",
 							"BA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"icelands"
 						]
 					}
@@ -35,16 +35,16 @@
 			}
 		}
 	},
-	"core:sign": {
-		"types": {
-			"object": {
-				"templates": {
-					"ntIcelandsSignFallback": {
-						"animation": "AVXsnsn0.def",
-						"mask": [
+	"core:sign" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"ntIcelandsSignFallback" : {
+						"animation" : "AVXsnsn0.def",
+						"mask" : [
 							"A"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"icelands"
 						]
 					}
@@ -52,18 +52,18 @@
 			}
 		}
 	},
-	"core:abandonedMine": {
-		"types": {
-			"mine": {
-				"templates": {
-					"ntIcelandsAbandonedMineFallback": {
-						"animation": "AVXamSn.def",
-						"mask": [
+	"core:abandonedMine" : {
+		"types" : {
+			"mine" : {
+				"templates" : {
+					"ntIcelandsAbandonedMineFallback" : {
+						"animation" : "AVXamSn.def",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VBAB"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"icelands"
 						]
 					}

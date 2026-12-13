@@ -1,14 +1,14 @@
 {
-	"core:corpse": {
-		"types": {
-			"corpse": {
-				"templates": {
-					"ntShallowsCorpseFallback": {
-						"animation": "AVXskds0.def",
-						"mask": [
+	"core:corpse" : {
+		"types" : {
+			"corpse" : {
+				"templates" : {
+					"ntShallowsCorpseFallback" : {
+						"animation" : "AVXskds0.def",
+						"mask" : [
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"shallows"
 						]
 					}
@@ -16,17 +16,17 @@
 			}
 		}
 	},
-	"core:abandonedMine": {
-		"types": {
-			"mine": {
-				"templates": {
-					"ntShallowsAbandonedMineFallback": {
-						"animation": "AVXamSu.def",
-						"mask": [
+	"core:abandonedMine" : {
+		"types" : {
+			"mine" : {
+				"templates" : {
+					"ntShallowsAbandonedMineFallback" : {
+						"animation" : "AVXamSu.def",
+						"mask" : [
 							"VVVV",
 							"VBAB"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"shallows"
 						]
 					}
