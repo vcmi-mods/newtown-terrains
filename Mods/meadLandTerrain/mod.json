@@ -40,6 +40,7 @@
 		"config/meadLand/obstacles/obstacles.json"
 	],
 	"objects" : [
+		"config/coverage/verifiedFallbacks.json",
 		"config/meadLand/decorations/canyon.json",
 		"config/meadLand/decorations/flowers.json",
 		"config/meadLand/decorations/grasstHills.json",

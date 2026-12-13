@@ -1,7 +1,7 @@
 {
 	"core:lighthouse" : {
 		"types" : {
-			"object" : {
+			"lighthouse" : {
 				"templates" : {
 					"wfAVXlths0" : {
 						"animation" : "spoiledLand/objects/lighthouse/AVXlths0",

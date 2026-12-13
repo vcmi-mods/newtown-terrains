@@ -1,0 +1,26 @@
+{
+	"core:abandonedMine" : {
+		"types" : {
+			"mine" : {
+				"templates" : {
+					"jungleAVXhilg1" : {
+						"animation" : "jungle/objects/abandonedMine/AVXamjun",
+						"visitableFrom" : [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask" : [
+							"VVVV",
+							"VVVV",
+							"VBAB"
+						],
+						"allowedTerrains" : [
+							"jungle"
+						]
+					}
+				}
+			}
+		}
+	}
+}

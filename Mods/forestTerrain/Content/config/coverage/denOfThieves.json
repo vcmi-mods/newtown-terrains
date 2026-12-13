@@ -1,0 +1,25 @@
+{
+	"core:denOfThieves" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"forestDenOfThievesFallback" : {
+						"animation" : "avxdent.def",
+						"visitableFrom" : [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask" : [
+							"VV",
+							"BA"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					}
+				}
+			}
+		}
+	}
+}

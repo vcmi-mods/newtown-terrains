@@ -3,7 +3,7 @@
 		"text" : "Toxic River",
 		"shortIdentifier" : "pw",
 		"tilesFilename" : "spoiledLand/decorations/river/spoLanToxiWatRiv",
-		"delta" : "sspoiledLand/decorations/river/spoLanDelt",
+		"delta" : "spoiledLand/decorations/river/spoLanDelt",
 		"paletteAnimation" : [
 			{
 				"start" : 240,

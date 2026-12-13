@@ -2,7 +2,7 @@
 	"fieldGloryBones" : {
 		"biome" : {
 			"terrain" : "fieldGlory",
-			"objectType" : "rock"
+			"objectType" : "animal"
 		},
 		"templates" : [
 			"glorybon00",
@@ -63,7 +63,6 @@
 			"objectType" : "crater"
 		},
 		"templates" : [
-			"FGHOLE01",
 			"FGHOLE02"
 		]
 	},

@@ -2,7 +2,7 @@
 	"fieryLandFire" : {
 		"biome" : {
 			"terrain" : "fieryLand",
-			"objectType" : "lake"
+			"objectType" : "other"
 		},
 		"templates" : [
 			"firefieryLand01",
@@ -13,15 +13,6 @@
 			"firefieryLand07",
 			"firefieryLand08",
 			"firefieryLand09"
-		]
-	},
-	"fieryLandHole" : {
-		"biome" : {
-			"terrain" : "fieryLand",
-			"objectType" : "crater"
-		},
-		"templates" : [
-			"fieryLandHole"
 		]
 	},
 	"fieryLandLavaflow" : {

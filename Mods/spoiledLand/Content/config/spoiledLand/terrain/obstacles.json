@@ -18,7 +18,7 @@
 			142,
 			143
 		],
-		"animation" : "spoiledland/obstacles/spoLanObLv2.bmp",
+		"animation" : "spoiledland/obstacles/spoLanObLv2.png",
 		"absolute" : true
 	},
 	"slAbsoluteHorizontal" : {
@@ -41,7 +41,7 @@
 			106,
 			107
 		],
-		"animation" : "spoiledland/obstacles/spoLanObLv1.bmp",
+		"animation" : "spoiledland/obstacles/spoLanObLv1.png",
 		"absolute" : true
 	},
 	"acidCrack" : {

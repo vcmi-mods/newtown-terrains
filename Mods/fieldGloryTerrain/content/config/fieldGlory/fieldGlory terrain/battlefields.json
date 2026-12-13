@@ -1,6 +1,6 @@
 {
 	"fieldGlory" : {
-		"graphics" : "fieldGlory/fieldGlory bgy.bmp",
+		"graphics" : "fieldGlory/fieldGlory bgy.png",
 		"bonuses" : [
 			{
 				"type" : "LUCK",

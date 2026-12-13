@@ -14,7 +14,7 @@
 			94,
 			111
 		],
-		"animation" : "fieldGlory/ob_fg001.bmp",
+		"animation" : "fieldGlory/ob_fg001.png",
 		"absolute" : true
 	},
 	"ob_fog002" : {

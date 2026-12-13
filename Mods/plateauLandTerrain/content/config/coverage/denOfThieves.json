@@ -1,0 +1,25 @@
+{
+	"core:denOfThieves" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"plateauDenOfThievesFallback" : {
+						"animation" : "avxdend0.def",
+						"visitableFrom" : [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask" : [
+							"VV",
+							"BA"
+						],
+						"allowedTerrains" : [
+							"plateau"
+						]
+					}
+				}
+			}
+		}
+	}
+}

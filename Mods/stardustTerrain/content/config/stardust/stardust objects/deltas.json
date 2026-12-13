@@ -10,7 +10,10 @@
 							"VVV",
 							"VVV"
 						],
-						"zIndex" : 100
+						"zIndex" : 100,
+						"allowedTerrains" : [
+							"stardust"
+						]
 					},
 					"stardelt2" : {
 						"animation" : "star river/stardelt2.def",
@@ -19,7 +22,10 @@
 							"VVV",
 							"VVV"
 						],
-						"zIndex" : 100
+						"zIndex" : 100,
+						"allowedTerrains" : [
+							"stardust"
+						]
 					},
 					"stardelt3" : {
 						"animation" : "star river/stardelt3.def",
@@ -28,7 +34,10 @@
 							"VVV",
 							"VVV"
 						],
-						"zIndex" : 100
+						"zIndex" : 100,
+						"allowedTerrains" : [
+							"stardust"
+						]
 					},
 					"stardelt4" : {
 						"animation" : "star river/stardelt4.def",
@@ -37,7 +46,10 @@
 							"VVV",
 							"VVV"
 						],
-						"zIndex" : 100
+						"zIndex" : 100,
+						"allowedTerrains" : [
+							"stardust"
+						]
 					}
 				}
 			}

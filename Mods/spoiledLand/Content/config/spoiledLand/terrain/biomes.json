@@ -2,7 +2,7 @@
 	"spoiledLandBones" : {
 		"biome" : {
 			"terrain" : "spoiledLand",
-			"objectType" : "rock"
+			"objectType" : "animal"
 		},
 		"templates" : [
 			"spoLanBon00",
@@ -46,15 +46,6 @@
 			"AVLctrl0"
 		]
 	},
-	"spoiledLandHole" : {
-		"biome" : {
-			"terrain" : "spoiledLand",
-			"objectType" : "crater"
-		},
-		"templates" : [
-			"spoLanHole"
-		]
-	},
 	"spoiledLandLavalake" : {
 		"biome" : {
 			"terrain" : "spoiledLand",
@@ -90,18 +81,6 @@
 			"spoLandToxLiq27",
 			"spoLandToxLiq28",
 			"spoLandToxLiq29"
-		]
-	},
-	"spoiledLandDeltas" : {
-		"biome" : {
-			"terrain" : "spoiledLand",
-			"objectType" : "lake"
-		},
-		"templates" : [
-			"spoLanDelt1",
-			"spoLanDelt2",
-			"spoLanDelt3",
-			"spoLanDelt4"
 		]
 	},
 	"spoiledLandDeadvegetation" : {
@@ -146,6 +125,20 @@
 			"spoLanVol04",
 			"spoLanVol05",
 			"spoLanVol06"
+		]
+	},
+	"spoiledLandMountains" : {
+		"biome" : {
+			"terrain" : "spoiledLand",
+			"objectType" : "mountain"
+		},
+		"templates" : [
+			"spoLanMoun01",
+			"spoLanMoun02",
+			"spoLanMoun03",
+			"spoLanMoun04",
+			"spoLanMoun05",
+			"spoLanMoun06"
 		]
 	}
 }

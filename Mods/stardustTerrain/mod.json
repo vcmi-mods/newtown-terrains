@@ -45,6 +45,8 @@
 	],
 
 	"objects" : [
+		"config/coverage/verifiedFallbacks.json",
+		"config/coverage/observatory.json",
 		"config/stardust/stardust objects/deltas.json",
 		"config/stardust/stardust objects/trees.json",
 		"config/stardust/stardust objects/artichokes.json",

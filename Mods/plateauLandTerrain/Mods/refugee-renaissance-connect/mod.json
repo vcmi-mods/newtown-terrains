@@ -1,0 +1,22 @@
+{
+	"name" : "Refugee connector - Renaissance",
+	"description" : "Allows the Renaissance edition of Refugee to treat Plateau as its native terrain.",
+	"modType" : "Compatibility",
+	"version" : "1.0",
+	"author" : "",
+	"contact" : "none",
+	"changelog" : {
+		"1.0" : [
+			"Initial release"
+		]
+	},
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"depends" : [
+		"refugee-town.02renaissance"
+	],
+	"factions" : [
+		"config/terrain/refugeeTerrain.json"
+	]
+}

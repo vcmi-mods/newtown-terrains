@@ -53,6 +53,8 @@
 		"config/heatherThicket/battlefields/battlefields.json"
 	],
 	"objects" : [
+		"config/coverage/verifiedFallbacks.json",
+		"config/coverage/observatory.json",
 		"config/heatherThicket/decorations/flowers.json",
 		"config/heatherThicket/decorations/grassHills.json",
 		"config/heatherThicket/decorations/hole.json",

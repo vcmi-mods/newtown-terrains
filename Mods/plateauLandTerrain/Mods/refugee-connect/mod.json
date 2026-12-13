@@ -2,7 +2,7 @@
 	"name" : "Refugee connector",
 	"description" : "Allows the Refugee faction to find its native refuge among the harsh Plateau heights.",
 	"modType" : "Compatibility",
-	"version" : "1.0",
+	"version" : "1.1",
 	"author" : "",
 	"contact" : "none",
 	"chinese" : {
@@ -10,15 +10,18 @@
 		"description" : "这个子模组可以让高原成为边荒的主地形。"
 	},
 	"changelog" : {
+		"1.1" : [
+			"Target the Modern edition of Refugee Legacy Collection"
+		],
 		"1.0" : [
 			"Initial release"
 		]
 	},
 	"compatibility" : {
-		"min" : "1.5.0"
+		"min" : "1.8.0"
 	},
 	"depends" : [
-		"refugee-town"
+		"refugee-town.04modern"
 	],
 	"factions" : [
 		"config/terrain/refugeeTerrain.json"

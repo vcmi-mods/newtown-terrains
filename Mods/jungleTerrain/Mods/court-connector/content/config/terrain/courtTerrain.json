@@ -1,0 +1,7 @@
+{
+	"old-court-town:court" : {
+		"nativeTerrain" : [
+			"newtown-terrains.jungleterrain:jungle"
+		]
+	}
+}

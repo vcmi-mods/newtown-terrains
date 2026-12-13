@@ -43,7 +43,7 @@
 	"meadLandGrassthills" : {
 		"biome" : {
 			"terrain" : "meadLand",
-			"objectType" : "tree"
+			"objectType" : "rock"
 		},
 		"templates" : [
 			"grasstHillsmeadLand01",
@@ -61,15 +61,6 @@
 			"grasstHillsmeadLand13",
 			"grasstHillsmeadLand14",
 			"grasstHillsmeadLand15"
-		]
-	},
-	"meadLandHole" : {
-		"biome" : {
-			"terrain" : "meadLand",
-			"objectType" : "crater"
-		},
-		"templates" : [
-			"meadLandHole"
 		]
 	},
 	"meadLandLavaflow" : {
@@ -201,6 +192,16 @@
 			"meadLandTre18",
 			"meadLandTre19",
 			"meadLandTre20"
+		]
+	},
+	"meadLandStatues" : {
+		"biome" : {
+			"terrain" : "meadLand",
+			"objectType" : "structure"
+		},
+		"templates" : [
+			"statueMeadLand01",
+			"statueMeadLand02"
 		]
 	}
 }

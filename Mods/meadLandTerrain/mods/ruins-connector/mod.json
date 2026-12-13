@@ -2,19 +2,22 @@
 	"name" : "Ruins connector",
 	"description" : "Allows the Ruins faction to settle naturally among the open fields of Pasturage.",
 	"modType" : "Compatibility",
-	"version" : "1.0",
+	"version" : "1.1",
 	"author" : "",
 	"contact" : "none",
 	"changelog" : {
+		"1.1" : [
+			"Target the Modern edition of Ruin Legacy Collection"
+		],
 		"1.0" : [
 			"Initial release"
 		]
 	},
 	"compatibility" : {
-		"min" : "1.4.0"
+		"min" : "1.8.0"
 	},
 	"depends" : [
-		"ruins-town"
+		"ruins-town.04modern"
 	],
 	"factions" : [
 		"config/terrain/meadTerrain.json"

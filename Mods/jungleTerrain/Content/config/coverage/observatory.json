@@ -1,0 +1,26 @@
+{
+	"core:redwoodObservatory" : {
+		"types" : {
+			"redwoodObservatory" : {
+				"templates" : {
+					"jungleObservatoryFallback" : {
+						"animation" : "avxredw.def",
+						"visitableFrom" : [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask" : [
+							"VV",
+							"VV",
+							"VA"
+						],
+						"allowedTerrains" : [
+							"jungle"
+						]
+					}
+				}
+			}
+		}
+	}
+}

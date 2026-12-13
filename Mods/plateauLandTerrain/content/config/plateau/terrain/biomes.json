@@ -2,7 +2,7 @@
 	"plateauBones" : {
 		"biome" : {
 			"terrain" : "plateau",
-			"objectType" : "rock"
+			"objectType" : "animal"
 		},
 		"templates" : [
 			"plateau_praBo01",
@@ -166,15 +166,6 @@
 			"plateauTre10",
 			"plateauTre11",
 			"plateauTre12"
-		]
-	},
-	"plateauHole" : {
-		"biome" : {
-			"terrain" : "plateau",
-			"objectType" : "crater"
-		},
-		"templates" : [
-			"plateauHole"
 		]
 	}
 }

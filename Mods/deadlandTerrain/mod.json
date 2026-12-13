@@ -46,6 +46,7 @@
 		"config/deadland-terrain/roads.json"
 	],
 	"objects" : [
+		"config/deadland-terrain/deltas.json",
 		"config/deadland-decorations/bones.json",
 		"config/deadland-decorations/deadTree.json",
 		"config/deadland-decorations/deadTrees.json",

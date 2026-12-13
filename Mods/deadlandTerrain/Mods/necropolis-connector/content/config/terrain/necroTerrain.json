@@ -1,0 +1,7 @@
+{
+	"core:necropolis" : {
+		"nativeTerrain" : [
+			"newtown-terrains.deadlandterrain:deadland"
+		]
+	}
+}

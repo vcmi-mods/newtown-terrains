@@ -9,6 +9,9 @@
 							"VVV",
 							"VVV",
 							"VVV"
+						],
+						"allowedTerrains" : [
+							"spoiledLand"
 						]
 					},
 					"spoLanDelt2" : {
@@ -17,6 +20,9 @@
 							"VVV",
 							"VVV",
 							"VVV"
+						],
+						"allowedTerrains" : [
+							"spoiledLand"
 						]
 					},
 					"spoLanDelt3" : {
@@ -25,6 +31,9 @@
 							"VVV",
 							"VVV",
 							"VVV"
+						],
+						"allowedTerrains" : [
+							"spoiledLand"
 						]
 					},
 					"spoLanDelt4" : {
@@ -33,6 +42,9 @@
 							"VVV",
 							"VVV",
 							"VVV"
+						],
+						"allowedTerrains" : [
+							"spoiledLand"
 						]
 					}
 				}

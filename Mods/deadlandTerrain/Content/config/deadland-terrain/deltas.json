@@ -1,0 +1,54 @@
+{
+	"core:riverDelta" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"deadlandDelta1" : {
+						"animation" : "deadland-rivers/clrdelt1.def",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"allowedTerrains" : [
+							"deadland"
+						]
+					},
+					"deadlandDelta2" : {
+						"animation" : "deadland-rivers/clrdelt2.def",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"allowedTerrains" : [
+							"deadland"
+						]
+					},
+					"deadlandDelta3" : {
+						"animation" : "deadland-rivers/clrdelt3.def",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"allowedTerrains" : [
+							"deadland"
+						]
+					},
+					"deadlandDelta4" : {
+						"animation" : "deadland-rivers/clrdelt4.def",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"allowedTerrains" : [
+							"deadland"
+						]
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,26 @@
+{
+	"core:redwoodObservatory" : {
+		"types" : {
+			"redwoodObservatory" : {
+				"templates" : {
+					"stardustObservatoryFallback" : {
+						"animation" : "avxredw.def",
+						"visitableFrom" : [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask" : [
+							"VV",
+							"VV",
+							"VA"
+						],
+						"allowedTerrains" : [
+							"stardust"
+						]
+					}
+				}
+			}
+		}
+	}
+}

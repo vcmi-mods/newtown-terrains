@@ -1,0 +1,26 @@
+{
+	"core:marlettoTower" : {
+		"types" : {
+			"marlettoTower" : {
+				"templates" : {
+					"forestJunMarTow" : {
+						"animation" : "forest/objects/marlettoTower/junMarTow",
+						"visitableFrom" : [
+							"---",
+							"-+-",
+							"+++"
+						],
+						"mask" : [
+							"VVB",
+							"VBB",
+							"VBA"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					}
+				}
+			}
+		}
+	}
+}

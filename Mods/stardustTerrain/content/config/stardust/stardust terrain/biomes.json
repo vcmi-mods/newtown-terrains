@@ -1,16 +1,4 @@
 {
-	"stardustDeltas" : {
-		"biome" : {
-			"terrain" : "stardust",
-			"objectType" : "lake"
-		},
-		"templates" : [
-			"stardelt1",
-			"stardelt2",
-			"stardelt3",
-			"stardelt4"
-		]
-	},
 	"stardustTrees" : {
 		"biome" : {
 			"terrain" : "stardust",
@@ -34,7 +22,7 @@
 	"stardustArtichokes" : {
 		"biome" : {
 			"terrain" : "stardust",
-			"objectType" : "rock"
+			"objectType" : "plant"
 		},
 		"templates" : [
 			"arti_01",
@@ -104,7 +92,6 @@
 			"objectType" : "crater"
 		},
 		"templates" : [
-			"starH0119",
 			"starH0010",
 			"starH0120"
 		]

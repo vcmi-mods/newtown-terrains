@@ -48,6 +48,8 @@
 	],
 
 	"objects" : [
+		"config/coverage/verifiedFallbacks.json",
+		"config/coverage/observatory.json",
 		"config/shallowsobjects/deltas.json",
 		"config/shallowsobjects/bones.json",
 		"config/shallowsobjects/chasms.json",

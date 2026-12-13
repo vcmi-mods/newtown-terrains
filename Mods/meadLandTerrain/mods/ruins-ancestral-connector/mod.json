@@ -1,0 +1,22 @@
+{
+	"name" : "Ruins connector - Ancestral Ruins",
+	"description" : "Allows the Ancestral Ruins edition of Ruin Legacy Collection to treat Pasturage as its native terrain.",
+	"modType" : "Compatibility",
+	"version" : "1.0",
+	"author" : "",
+	"contact" : "none",
+	"changelog" : {
+		"1.0" : [
+			"Initial release"
+		]
+	},
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"depends" : [
+		"ruins-town.01ancestral"
+	],
+	"factions" : [
+		"config/terrain/meadTerrain.json"
+	]
+}

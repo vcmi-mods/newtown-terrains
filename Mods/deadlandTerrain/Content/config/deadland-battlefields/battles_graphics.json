@@ -1,14 +1,14 @@
 {
 	"deadland_back1" : {
-		"graphics" : "deadland-battlefields/Cursed.bmp"
+		"graphics" : "deadland-battlefields/Cursed.png"
 	},
 	"deadland_back2" : {
-		"graphics" : "deadland-battlefields/cursed10.bmp"
+		"graphics" : "deadland-battlefields/cursed10.png"
 	},
 	"deadland_back3" : {
-		"graphics" : "deadland-battlefields/cursed2.bmp"
+		"graphics" : "deadland-battlefields/cursed2.png"
 	},
 	"deadland_back4" : {
-		"graphics" : "deadland-battlefields/cursed3.bmp"
+		"graphics" : "deadland-battlefields/cursed3.png"
 	}
 }

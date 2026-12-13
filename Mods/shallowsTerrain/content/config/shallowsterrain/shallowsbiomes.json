@@ -91,7 +91,7 @@
 	"shallowsbones" : {
 		"biome" : {
 			"terrain" : "shallows",
-			"objectType" : "rock"
+			"objectType" : "animal"
 		},
 		"templates" : [
 			"AVXSKDS222",
@@ -105,7 +105,7 @@
 	"shallowsseamonsterbones" : {
 		"biome" : {
 			"terrain" : "shallows",
-			"objectType" : "rock"
+			"objectType" : "animal"
 		},
 		"templates" : [
 			"AVXSKDS111",
@@ -176,9 +176,8 @@
 			"objectType" : "crater"
 		},
 		"templates" : [
-			"AVLctrd0",
-			"xFVOD0120",
-			"xFVOD0119"
+			"xAVLctrd0",
+			"xFVOD0120"
 		]
 	},
 	"shallowsReefs" : {
@@ -245,7 +244,8 @@
 			"xFrgCra26",
 			"xFrgCra27",
 			"xFrgCra28",
-			"xFrgCra29"
+			"xFrgCra29",
+			"xFrgCra30"
 		]
 	},
 	"shallowssunkenRuins" : {
