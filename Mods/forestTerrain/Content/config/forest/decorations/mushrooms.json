@@ -1,0 +1,65 @@
+{
+	"core:mushrooms" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"forestJunLanMus01" : {
+						"animation" : "forest/decorations/mushrooms/junLanMus01",
+						"mask" : [
+							"VB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanMus02" : {
+						"animation" : "forest/decorations/mushrooms/junLanMus02",
+						"mask" : [
+							"VB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanMus03" : {
+						"animation" : "forest/decorations/mushrooms/junLanMus03",
+						"mask" : [
+							"VB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanMus04" : {
+						"animation" : "forest/decorations/mushrooms/junLanMus04",
+						"mask" : [
+							"VB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanMus05" : {
+						"animation" : "forest/decorations/mushrooms/junLanMus05",
+						"mask" : [
+							"VB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanMus06" : {
+						"animation" : "forest/decorations/mushrooms/junLanMus06",
+						"mask" : [
+							"VVVV",
+							"BBBB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					}
+				}
+			}
+		}
+	}
+}

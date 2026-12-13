@@ -1,0 +1,62 @@
+{
+	"name" : "Jungle",
+	"description" : "A dense tropical wilderness of lush vegetation, ancient ruins and hidden lakes.",
+	"modType" : "Objects",
+	"version" : "1.0",
+	"author" : "Noname, Fred79 for objects",
+	"contact" : "none",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"conflicts" : [
+		"old-court-town.jungle-land"
+	],
+	"changelog" : {
+		"1.0" : [
+			"Migrated Jungle to New Terrains for VCMI 1.8; restored Ancient Temple and added RMG biomes."
+		],
+		"0.0.1" : [
+			"Original release"
+		]
+	},
+	"terrains" : [
+		"config/jungle/terrain/terrains.json"
+	],
+	"obstacles" : [
+		"config/jungle/terrain/obstacles.json"
+	],
+	"battlefields" : [
+		"config/jungle/battlefields/battlefields.json"
+	],
+	"objects" : [
+		"config/coverage/verifiedFallbacks.json",
+		"config/coverage/denOfThieves.json",
+		"config/coverage/observatory.json",
+		"config/jungle/decorations/flowers.json",
+		"config/jungle/decorations/mountains.json",
+		"config/jungle/decorations/mushrooms.json",
+		"config/jungle/decorations/oakTrees.json",
+		"config/jungle/decorations/rocks.json",
+		"config/jungle/decorations/shrubs.json",
+		"config/jungle/decorations/stump.json",
+		"config/jungle/decorations/swaleHill.json",
+		"config/jungle/decorations/lakes.json",
+		"config/jungle/decorations/trees.json",
+		"config/jungle/objects/abandonedMine.json",
+		"config/jungle/objects/arena.json",
+		"config/jungle/objects/dragonUtopia.json",
+		"config/jungle/objects/hillFort.json",
+		"config/jungle/objects/jungleHole.json",
+		"config/jungle/objects/library.json",
+		"config/jungle/objects/marlettoTower.json",
+		"config/jungle/objects/witchHut.json",
+		"config/jungle/special/mines.json",
+		"config/jungle/special/obelisks.json",
+		"config/jungle/special/signs.json",
+		"config/jungle/special/subgates.json",
+		"config/jungle/objects/ancientTemple.json"
+	],
+	"biomes" : [
+		"config/jungle/terrain/biomes.json"
+	]
+}

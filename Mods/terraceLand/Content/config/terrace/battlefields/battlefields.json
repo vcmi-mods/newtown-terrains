@@ -1,8 +1,8 @@
 {
 	"battlefield_01" : {
-		"graphics" : "terrace/battlefields/CmBkGrMt.bmp"
+		"graphics" : "terrace/battlefields/CmBkGrMt.png"
 	},
 	"battlefield_02" : {
-		"graphics" : "terrace/battlefields/CmBkGrTr.bmp"
+		"graphics" : "terrace/battlefields/CmBkGrTr.png"
 	}
 }

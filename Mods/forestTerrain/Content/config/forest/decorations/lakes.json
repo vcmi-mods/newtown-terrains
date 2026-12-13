@@ -1,0 +1,40 @@
+{
+	"core:lake" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"forestJunLanLak00" : {
+						"animation" : "forest/decorations/lakes/junLanLak00",
+						"mask" : [
+							"VBBBBVV",
+							"VBBBBBV",
+							"VVBBBBV"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanLak01" : {
+						"animation" : "forest/decorations/lakes/junLanLak01",
+						"mask" : [
+							"VBBB",
+							"VBBB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanLak02" : {
+						"animation" : "forest/decorations/lakes/junLanLak02",
+						"mask" : [
+							"BBB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					}
+				}
+			}
+		}
+	}
+}

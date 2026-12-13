@@ -1,0 +1,26 @@
+{
+	"core:witchHut" : {
+		"types" : {
+			"witchHut" : {
+				"templates" : {
+					"forestWitchHut" : {
+						"animation" : "forest/objects/witchHut/forestWitchHut",
+						"visitableFrom" : [
+							"---",
+							"-+-",
+							"+++"
+						],
+						"mask" : [
+							"VVV",
+							"VBV",
+							"VAV"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"name" : "Sylvan connector",
+	"description" : "Allows the Sylvan faction to treat Forest as its native terrain.",
+	"modType" : "Compatibility",
+	"author" : "",
+	"version" : "1.0",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"depends" : [
+		"sylvan-town"
+	],
+	"factions" : [
+		"config/terrain/sylvanTerrain.json"
+	]
+}

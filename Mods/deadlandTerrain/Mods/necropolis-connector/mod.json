@@ -1,0 +1,14 @@
+{
+	"name" : "Necropolis connector",
+	"description" : "Makes Dead Land the native terrain of Necropolis instead of Dirt. Enable manually if desired.",
+	"modType" : "Objects",
+	"version" : "1.0",
+	"author" : "New Terrains contributors",
+	"keepDisabled" : true,
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"factions" : [
+		"config/terrain/necroTerrain.json"
+	]
+}

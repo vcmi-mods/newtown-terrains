@@ -15,7 +15,7 @@
 						"LOOPFAER"
 					],
 					"visit" : [
-						"LUCK"
+						"MORALE"
 					]
 				},
 				"rewards" : [
@@ -26,7 +26,7 @@
 								"type" : "MORALE",
 								"val" : 2,
 								"duration" : "ONE_BATTLE",
-								"description" : 95
+								"description" : "Dancer in Starlight visited (%+d morale)"
 							}
 						]
 					}

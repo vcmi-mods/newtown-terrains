@@ -1,0 +1,63 @@
+{
+	"name" : "Forest",
+	"description" : "A lush woodland of birches, pines, willows and hidden ancient ruins.",
+	"modType" : "Objects",
+	"version" : "1.0",
+	"author" : "Noname, Fred79 for objects",
+	"contact" : "none",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"conflicts" : [
+		"sylvan.forest-land",
+		"sylvan-town.forest-land"
+	],
+	"changelog" : {
+		"1.0" : [
+			"Migrated Forest to New Terrains for VCMI 1.8; restored decorations, objects and RMG biomes."
+		],
+		"0.0.1" : [
+			"Original release"
+		]
+	},
+	"terrains" : [
+		"config/forest/terrain/terrains.json"
+	],
+	"obstacles" : [
+		"config/forest/terrain/obstacles.json"
+	],
+	"battlefields" : [
+		"config/forest/battlefields/battlefields.json"
+	],
+	"objects" : [
+		"config/coverage/verifiedFallbacks.json",
+		"config/coverage/denOfThieves.json",
+		"config/coverage/observatory.json",
+		"config/forest/decorations/flowers.json",
+		"config/forest/decorations/lakes.json",
+		"config/forest/decorations/mountains.json",
+		"config/forest/decorations/mushrooms.json",
+		"config/forest/decorations/oakTrees.json",
+		"config/forest/decorations/pineTrees.json",
+		"config/forest/decorations/shrubs.json",
+		"config/forest/decorations/stump.json",
+		"config/forest/decorations/trees.json",
+		"config/forest/decorations/willowTrees.json",
+		"config/forest/objects/abandonedMine.json",
+		"config/forest/objects/ancientTemple.json",
+		"config/forest/objects/arena.json",
+		"config/forest/objects/dragonUtopia.json",
+		"config/forest/objects/forestHole.json",
+		"config/forest/objects/hillFort.json",
+		"config/forest/objects/library.json",
+		"config/forest/objects/marlettoTower.json",
+		"config/forest/objects/witchHut.json",
+		"config/forest/special/mines.json",
+		"config/forest/special/obelisks.json",
+		"config/forest/special/signs.json",
+		"config/forest/special/subgates.json"
+	],
+	"biomes" : [
+		"config/forest/terrain/biomes.json"
+	]
+}

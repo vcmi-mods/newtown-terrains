@@ -3,7 +3,7 @@
 		"types" : {
 			"object" : {
 				"templates" : {
-					"terraceTree01" : {
+					"terraceOtherTree01" : {
 						"animation" : "terrace/decorations/trees/avlpntr0",
 						"mask" : [
 							"VB",
@@ -23,7 +23,7 @@
 							"terrace"
 						]
 					},
-					"terraceTree03" : {
+					"terraceOtherTree03" : {
 						"animation" : "terrace/decorations/trees/avlpntr2",
 						"mask" : [
 							"VVBB",
@@ -34,7 +34,7 @@
 							"terrace"
 						]
 					},
-					"terraceTree04" : {
+					"terraceOtherTree04" : {
 						"animation" : "terrace/decorations/trees/avlpntr3",
 						"mask" : [
 							"VVBB",
@@ -45,7 +45,7 @@
 							"terrace"
 						]
 					},
-					"terraceTree05" : {
+					"terraceOtherTree05" : {
 						"animation" : "terrace/decorations/trees/avlpntr4",
 						"mask" : [
 							"VBBV",
@@ -56,7 +56,7 @@
 							"terrace"
 						]
 					},
-					"terraceTree06" : {
+					"terraceOtherTree06" : {
 						"animation" : "terrace/decorations/trees/avlpntr5",
 						"mask" : [
 							"VBBV",
@@ -67,7 +67,7 @@
 							"terrace"
 						]
 					},
-					"terraceTree07" : {
+					"terraceOtherTree07" : {
 						"animation" : "terrace/decorations/trees/AVLPNTR6",
 						"mask" : [
 							"VBBV",
@@ -79,7 +79,7 @@
 							"terrace"
 						]
 					},
-					"terraceTree08" : {
+					"terraceOtherTree08" : {
 						"animation" : "terrace/decorations/trees/AVLPNTR7",
 						"mask" : [
 							"VVBB",

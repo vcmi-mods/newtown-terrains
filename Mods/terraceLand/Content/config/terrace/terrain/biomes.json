@@ -59,15 +59,6 @@
 			"terraceflowers20"
 		]
 	},
-	"terraceHole" : {
-		"biome" : {
-			"terrain" : "terrace",
-			"objectType" : "crater"
-		},
-		"templates" : [
-			"tAVLholgz"
-		]
-	},
 	"terraceLake" : {
 		"biome" : {
 			"terrain" : "terrace",
@@ -195,14 +186,14 @@
 			"objectType" : "tree"
 		},
 		"templates" : [
-			"terraceTree01",
+			"terraceOtherTree01",
 			"terraceTree02",
-			"terraceTree03",
-			"terraceTree04",
-			"terraceTree05",
-			"terraceTree06",
-			"terraceTree07",
-			"terraceTree08"
+			"terraceOtherTree03",
+			"terraceOtherTree04",
+			"terraceOtherTree05",
+			"terraceOtherTree06",
+			"terraceOtherTree07",
+			"terraceOtherTree08"
 		]
 	}
 }

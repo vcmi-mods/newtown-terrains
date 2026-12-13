@@ -43,6 +43,8 @@
 		"config/plateau/obstacles/obstacles.json"
 	],
 	"objects" : [
+		"config/coverage/denOfThieves.json",
+		"config/coverage/observatory.json",
 		"config/plateau/decorations/bones.json",
 		"config/plateau/decorations/crater.json",
 		"config/plateau/decorations/flowers.json",

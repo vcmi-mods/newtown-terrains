@@ -1,11 +1,32 @@
 {
 	"name" : "New terrains",
-	"description" : "Expands the adventure map with 11 distinctive terrains:<br/><br/><br/><br/>• Dead Land<br/><br/>• Fields of Glory<br/><br/>• Fiery Land<br/><br/>• Heather Thicket<br/><br/>• Ice Sheet<br/><br/>• Pasturage<br/><br/>• Plateau<br/><br/>• Shallows<br/><br/>• Spoiled Land<br/><br/>• Stardust<br/><br/>• Terrace",
+	"description" : "Expands the adventure map with 13 distinctive terrains:<br/><br/><br/><br/>• Dead Land<br/><br/>• Fields of Glory<br/><br/>• Fiery Land<br/><br/>• Heather Thicket<br/><br/>• Ice Sheet<br/><br/>• Pasturage<br/><br/>• Plateau<br/><br/>• Shallows<br/><br/>• Spoiled Land<br/><br/>• Stardust<br/><br/>• Terrace<br/><br/>• Jungle<br/><br/>• Forest",
 	"modType" : "Objects",
 	"author" : "Ben Yan, zeryss, Kurek",
 	"contact" : "benyan9110@gmail.com",
-	"version" : "1.8.4",
+	"version" : "1.8.5",
 	"changelog" : {
+		"1.8.5" : [
+			"Added an optional, manually enabled Necropolis connector for Dead Land",
+			"Updated Pasturage compatibility for all four Ruin Legacy Collection editions and Plateau compatibility for all four Refugee editions",
+			"Corrected the Assembly Shop identifier while retaining its legacy alias",
+			"Corrected Dead Land obstacle width and removed obsolete battlefield background configurations",
+			"Fixed river deltas, Shallows crater reference and removed unused Heather Thicket river configuration",
+			"Removed unused decoration configurations referencing missing graphics",
+			"Restored the Spoiled Land lighthouse using its current core object subtype",
+			"Added English localization entries for Legacy edition connectors",
+			"Corrected Ice Hut and Dancer in Starlight morale descriptions and Dancer visit sound",
+			"Added standalone Jungle terrain, Ancient Temple, RMG biomes and optional Court connector",
+			"Added standalone Forest terrain, restored decorations and objects, RMG biomes and optional Sylvan connector",
+			"Added missing RMG biome groups for Dead Land, Pasturage and Spoiled Land",
+			"Added core Redwood Observatory fallback templates for nine terrains lacking dedicated variants",
+			"Added thematic Den of Thieves variants for Jungle, Forest and Plateau",
+			"Corrected RMG biome classifications, nonblocking decorations, Terrace tree IDs, Stardust artichokes and river delta terrain restrictions",
+			"Added 35 terrain-specific fallback object templates with original H3 geometry; all 13 terrains support the seven standard mines",
+			"Fixed legacy object identifiers in The frosted land scenario and completed English localization entries",
+			"Converted 46 BMP resources to PNG without changing pixels or palette entries; corrected explicit image references",
+			"Important: start a new game after changing terrain submods; old Jungle and Forest maps may require migration"
+		],
 		"1.8.4" : [
 			"Updated battle obstacles settings for VCMI 1.8"
 		],

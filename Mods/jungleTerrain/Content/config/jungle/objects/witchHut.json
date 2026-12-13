@@ -1,0 +1,26 @@
+{
+	"core:witchHut" : {
+		"types" : {
+			"witchHut" : {
+				"templates" : {
+					"jungle" : {
+						"animation" : "jungle/objects/witchHut/jungleWitchHut",
+						"visitableFrom" : [
+							"---",
+							"-+-",
+							"+++"
+						],
+						"mask" : [
+							"VVV",
+							"VBV",
+							"VAV"
+						],
+						"allowedTerrains" : [
+							"jungle"
+						]
+					}
+				}
+			}
+		}
+	}
+}

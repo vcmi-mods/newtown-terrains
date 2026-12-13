@@ -1,0 +1,64 @@
+{
+	"core:stump" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"forestJunLanStu01" : {
+						"animation" : "forest/decorations/stump/junLanStu01",
+						"mask" : [
+							"B"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanStu02" : {
+						"animation" : "forest/decorations/stump/junLanStu02",
+						"mask" : [
+							"B"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanStu03" : {
+						"animation" : "forest/decorations/stump/junLanStu03",
+						"mask" : [
+							"VB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanStu04" : {
+						"animation" : "forest/decorations/stump/junLanStu04",
+						"mask" : [
+							"B"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanStu05" : {
+						"animation" : "forest/decorations/stump/junLanStu05",
+						"mask" : [
+							"B"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanStu06" : {
+						"animation" : "forest/decorations/stump/junLanStu06",
+						"mask" : [
+							"VB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					}
+				}
+			}
+		}
+	}
+}

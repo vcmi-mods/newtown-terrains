@@ -1,0 +1,182 @@
+{
+	"core:flowers" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"forestJunLanFlo1" : {
+						"animation" : "forest/decorations/flowers/junLanFlo1",
+						"mask" : [
+							"VB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanFlo2" : {
+						"animation" : "forest/decorations/flowers/junLanFlo2",
+						"mask" : [
+							"VB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanFlo3" : {
+						"animation" : "forest/decorations/flowers/junLanFlo3",
+						"mask" : [
+							"VB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanFlo4" : {
+						"animation" : "forest/decorations/flowers/junLanFlo4",
+						"mask" : [
+							"VB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanFlo5" : {
+						"animation" : "forest/decorations/flowers/junLanFlo5",
+						"mask" : [
+							"VBV"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanFlo6" : {
+						"animation" : "forest/decorations/flowers/junLanFlo6",
+						"mask" : [
+							"VBV"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanFlo7" : {
+						"animation" : "forest/decorations/flowers/junLanFlo7",
+						"mask" : [
+							"BB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanFlo8" : {
+						"animation" : "forest/decorations/flowers/junLanFlo8",
+						"mask" : [
+							"BB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanFlo9" : {
+						"animation" : "forest/decorations/flowers/junLanFlo9",
+						"mask" : [
+							"BB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanFlo10" : {
+						"animation" : "forest/decorations/flowers/junLanFlo10",
+						"mask" : [
+							"BB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanFlo11" : {
+						"animation" : "forest/decorations/flowers/junLanFlo11",
+						"mask" : [
+							"BB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanFlo12" : {
+						"animation" : "forest/decorations/flowers/junLanFlo12",
+						"mask" : [
+							"VBB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanFlo13" : {
+						"animation" : "forest/decorations/flowers/junLanFlo13",
+						"mask" : [
+							"BB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanFlo14" : {
+						"animation" : "forest/decorations/flowers/junLanFlo14",
+						"mask" : [
+							"BB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanFlo15" : {
+						"animation" : "forest/decorations/flowers/junLanFlo15",
+						"mask" : [
+							"BB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanFlo17" : {
+						"animation" : "forest/decorations/flowers/junLanFlo17",
+						"mask" : [
+							"BBB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanFlo18" : {
+						"animation" : "forest/decorations/flowers/junLanFlo18",
+						"mask" : [
+							"BBB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanFlo19" : {
+						"animation" : "forest/decorations/flowers/junLanFlo19",
+						"mask" : [
+							"BBB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanFlo20" : {
+						"animation" : "forest/decorations/flowers/junLanFlo20",
+						"mask" : [
+							"VVV",
+							"BBB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					}
+				}
+			}
+		}
+	}
+}

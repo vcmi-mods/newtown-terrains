@@ -40,6 +40,7 @@
 		"config/fieryLand/obstacles/obstacles.json"
 	],
 	"objects" : [
+		"config/coverage/observatory.json",
 		"config/fieryLand/decorations/fire.json",
 		"config/fieryLand/decorations/hole.json",
 		"config/fieryLand/decorations/lavaFlow.json",

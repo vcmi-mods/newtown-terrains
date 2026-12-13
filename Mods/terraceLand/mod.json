@@ -43,6 +43,8 @@
 		"config/terrace/obstacles/obstacles.json"
 	],
 	"objects" : [
+		"config/coverage/verifiedFallbacks.json",
+		"config/coverage/observatory.json",
 		"config/terrace/decorations/bamboo.json",
 		"config/terrace/decorations/canyon.json",
 		"config/terrace/decorations/flowers.json",

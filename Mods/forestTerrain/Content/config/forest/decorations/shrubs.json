@@ -1,0 +1,170 @@
+{
+	"core:shrub" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"forestJunLanShr01" : {
+						"animation" : "forest/decorations/shrubs/junLanShr01",
+						"mask" : [
+							"VVB",
+							"VBB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanShr02" : {
+						"animation" : "forest/decorations/shrubs/junLanShr02",
+						"mask" : [
+							"VV",
+							"BB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanShr03" : {
+						"animation" : "forest/decorations/shrubs/junLanShr03",
+						"mask" : [
+							"VV",
+							"BB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanShr04" : {
+						"animation" : "forest/decorations/shrubs/junLanShr04",
+						"mask" : [
+							"VV",
+							"BB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanShr05" : {
+						"animation" : "forest/decorations/shrubs/junLanShr05",
+						"mask" : [
+							"VV",
+							"BB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanShr06" : {
+						"animation" : "forest/decorations/shrubs/junLanShr06",
+						"mask" : [
+							"VV",
+							"BB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanShr07" : {
+						"animation" : "forest/decorations/shrubs/junLanShr07",
+						"mask" : [
+							"VV",
+							"BB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanShr08" : {
+						"animation" : "forest/decorations/shrubs/junLanShr08",
+						"mask" : [
+							"VB",
+							"BB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanShr09" : {
+						"animation" : "forest/decorations/shrubs/junLanShr09",
+						"mask" : [
+							"VV",
+							"BB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanShr10" : {
+						"animation" : "forest/decorations/shrubs/junLanShr10",
+						"mask" : [
+							"VV",
+							"BB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanShr11" : {
+						"animation" : "forest/decorations/shrubs/junLanShr11",
+						"mask" : [
+							"VV",
+							"BB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanShr12" : {
+						"animation" : "forest/decorations/shrubs/junLanShr12",
+						"mask" : [
+							"VV",
+							"BB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanShr13" : {
+						"animation" : "forest/decorations/shrubs/junLanShr13",
+						"mask" : [
+							"VBV",
+							"VBV"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanShr14" : {
+						"animation" : "forest/decorations/shrubs/junLanShr14",
+						"mask" : [
+							"VBB",
+							"VBB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanShr15" : {
+						"animation" : "forest/decorations/shrubs/junLanShr15",
+						"mask" : [
+							"VVV",
+							"VBB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					},
+					"forestJunLanShr16" : {
+						"animation" : "forest/decorations/shrubs/junLanShr16",
+						"mask" : [
+							"VVV",
+							"VBB"
+						],
+						"allowedTerrains" : [
+							"forest"
+						]
+					}
+				}
+			}
+		}
+	}
+}

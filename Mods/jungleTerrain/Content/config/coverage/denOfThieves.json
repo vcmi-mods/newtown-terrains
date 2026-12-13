@@ -1,0 +1,25 @@
+{
+	"core:denOfThieves" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"jungleDenOfThievesFallback" : {
+						"animation" : "avxdent.def",
+						"visitableFrom" : [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask" : [
+							"VV",
+							"BA"
+						],
+						"allowedTerrains" : [
+							"jungle"
+						]
+					}
+				}
+			}
+		}
+	}
+}

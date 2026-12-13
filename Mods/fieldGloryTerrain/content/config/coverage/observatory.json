@@ -1,0 +1,26 @@
+{
+	"core:redwoodObservatory" : {
+		"types" : {
+			"redwoodObservatory" : {
+				"templates" : {
+					"fieldGloryObservatoryFallback" : {
+						"animation" : "avxredw.def",
+						"visitableFrom" : [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask" : [
+							"VV",
+							"VV",
+							"VA"
+						],
+						"allowedTerrains" : [
+							"fieldGlory"
+						]
+					}
+				}
+			}
+		}
+	}
+}

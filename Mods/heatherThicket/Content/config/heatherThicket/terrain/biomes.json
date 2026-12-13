@@ -16,7 +16,7 @@
 	"heatherThicketGrasshills" : {
 		"biome" : {
 			"terrain" : "heatherThicket",
-			"objectType" : "tree"
+			"objectType" : "rock"
 		},
 		"templates" : [
 			"heaThiHil01",
@@ -40,15 +40,6 @@
 			"heaThiHil19",
 			"heaThiHil20",
 			"heaThiHil21"
-		]
-	},
-	"heatherThicketHole" : {
-		"biome" : {
-			"terrain" : "heatherThicket",
-			"objectType" : "crater"
-		},
-		"templates" : [
-			"magicalHole"
 		]
 	},
 	"heatherThicketLake" : {
@@ -117,7 +108,7 @@
 	"heatherThicketOutcropping" : {
 		"biome" : {
 			"terrain" : "heatherThicket",
-			"objectType" : "crater"
+			"objectType" : "rock"
 		},
 		"templates" : [
 			"heaThiOut00",
@@ -181,7 +172,7 @@
 	"heatherThicketWaterfall" : {
 		"biome" : {
 			"terrain" : "heatherThicket",
-			"objectType" : "lake"
+			"objectType" : "other"
 		},
 		"templates" : [
 			"heaThiWat0",

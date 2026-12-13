@@ -53,6 +53,7 @@
 		"description" : "Ресурсы для ландшафта Исландии."
 	},
 	"objects" : [
+		"config/coverage/verifiedFallbacks.json",
 		"config/icelands/iceland objects/trees.json",
 		"config/icelands/iceland objects/chasms.json",
 		"config/icelands/iceland objects/flowers.json",

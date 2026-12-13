@@ -1,0 +1,57 @@
+{
+	"core:gardenOfRevelation": {
+		"types": {
+			"gardenOfRevelation": {
+				"templates": {
+					"ntqa09cTerraceGardenOfRevelation": {
+						"animation": "AVSgrdn0.def",
+						"mask": [
+							"VV",
+							"VA"
+						],
+						"allowedTerrains": [
+							"terrace"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:fountainOfYouth": {
+		"types": {
+			"fountainOfYouth": {
+				"templates": {
+					"ntTerraceFountainOfYouthFallback": {
+						"animation": "AVXfyth0.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VBA"
+						],
+						"allowedTerrains": [
+							"terrace"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:magicWell": {
+		"types": {
+			"magicWell": {
+				"templates": {
+					"ntTerraceMagicWellFallback": {
+						"animation": "AVXwelg0.def",
+						"mask": [
+							"VV",
+							"VA"
+						],
+						"allowedTerrains": [
+							"terrace"
+						]
+					}
+				}
+			}
+		}
+	}
+}

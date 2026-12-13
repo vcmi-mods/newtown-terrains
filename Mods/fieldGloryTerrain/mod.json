@@ -40,6 +40,8 @@
 		"description" : "Karmínové bojiště, kde stará vítězství a zapomenuté hroby stále formují půdu pod pochodujícími armádami."
 	},
 	"objects" : [
+		"config/coverage/verifiedFallbacks.json",
+		"config/coverage/observatory.json",
 		"config/fieldGlory/fieldGlory objects/bones.json",
 		"config/fieldGlory/fieldGlory objects/trees.json",
 		"config/fieldGlory/fieldGlory objects/flowers.json",

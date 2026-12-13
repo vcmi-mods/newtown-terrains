@@ -1,7 +1,10 @@
 {
 	"core:creatureBank" : {
 		"types" : {
-			" assemblyShop" : {
+			"assemblyShop" : {
+				"compatibilityIdentifiers" : [
+					" assemblyShop"
+				],
 				"name" : "Assembly Shop",
 				"templates" : {
 					"base" : {

@@ -1,0 +1,191 @@
+{
+	"forestFlowers" : {
+		"biome" : {
+			"terrain" : "forest",
+			"objectType" : "plant"
+		},
+		"templates" : [
+			"forestJunLanFlo1",
+			"forestJunLanFlo2",
+			"forestJunLanFlo3",
+			"forestJunLanFlo4",
+			"forestJunLanFlo5",
+			"forestJunLanFlo6",
+			"forestJunLanFlo7",
+			"forestJunLanFlo8",
+			"forestJunLanFlo9",
+			"forestJunLanFlo10",
+			"forestJunLanFlo11",
+			"forestJunLanFlo12",
+			"forestJunLanFlo13",
+			"forestJunLanFlo14",
+			"forestJunLanFlo15",
+			"forestJunLanFlo17",
+			"forestJunLanFlo18",
+			"forestJunLanFlo19",
+			"forestJunLanFlo20"
+		]
+	},
+	"forestLakes" : {
+		"biome" : {
+			"terrain" : "forest",
+			"objectType" : "lake"
+		},
+		"templates" : [
+			"forestJunLanLak00",
+			"forestJunLanLak01",
+			"forestJunLanLak02"
+		]
+	},
+	"forestMountains" : {
+		"biome" : {
+			"terrain" : "forest",
+			"objectType" : "mountain"
+		},
+		"templates" : [
+			"forLanMou01",
+			"forLanMou02",
+			"forLanMou03",
+			"forLanMou04",
+			"forLanMou05",
+			"forLanMou06"
+		]
+	},
+	"forestMushrooms" : {
+		"biome" : {
+			"terrain" : "forest",
+			"objectType" : "plant"
+		},
+		"templates" : [
+			"forestJunLanMus01",
+			"forestJunLanMus02",
+			"forestJunLanMus03",
+			"forestJunLanMus04",
+			"forestJunLanMus05",
+			"forestJunLanMus06"
+		]
+	},
+	"forestOakTrees" : {
+		"biome" : {
+			"terrain" : "forest",
+			"objectType" : "tree"
+		},
+		"templates" : [
+			"forLanOak00",
+			"forLanOak01",
+			"forLanOak02",
+			"forLanOak03",
+			"forLanOak04",
+			"forLanOak05",
+			"forLanOak06",
+			"forLanOak07",
+			"forLanOak08",
+			"forLanOak09",
+			"forLanOak10",
+			"forLanOak11"
+		]
+	},
+	"forestPineTrees" : {
+		"biome" : {
+			"terrain" : "forest",
+			"objectType" : "tree"
+		},
+		"templates" : [
+			"forLandPin01",
+			"forLandPin02",
+			"forLandPin03",
+			"forLandPin04",
+			"forLandPin05",
+			"forLandPin06",
+			"forLandPin07",
+			"forLandPin08",
+			"forLandPin09",
+			"forLandPin10",
+			"forLandPin11",
+			"forLandPin12",
+			"forLandPin13",
+			"forLandPin14",
+			"forLandPin15",
+			"forLandPin16"
+		]
+	},
+	"forestShrubs" : {
+		"biome" : {
+			"terrain" : "forest",
+			"objectType" : "plant"
+		},
+		"templates" : [
+			"forestJunLanShr01",
+			"forestJunLanShr02",
+			"forestJunLanShr03",
+			"forestJunLanShr04",
+			"forestJunLanShr05",
+			"forestJunLanShr06",
+			"forestJunLanShr07",
+			"forestJunLanShr08",
+			"forestJunLanShr09",
+			"forestJunLanShr10",
+			"forestJunLanShr11",
+			"forestJunLanShr12",
+			"forestJunLanShr13",
+			"forestJunLanShr14",
+			"forestJunLanShr15",
+			"forestJunLanShr16"
+		]
+	},
+	"forestStump" : {
+		"biome" : {
+			"terrain" : "forest",
+			"objectType" : "plant"
+		},
+		"templates" : [
+			"forestJunLanStu01",
+			"forestJunLanStu02",
+			"forestJunLanStu03",
+			"forestJunLanStu04",
+			"forestJunLanStu05",
+			"forestJunLanStu06"
+		]
+	},
+	"forestTrees" : {
+		"biome" : {
+			"terrain" : "forest",
+			"objectType" : "tree"
+		},
+		"templates" : [
+			"forLanBir00",
+			"forLanBir01",
+			"forLanBir02",
+			"forLanBir03",
+			"forLanBir04",
+			"forLanBir05",
+			"forLanBir06",
+			"forLanBir07",
+			"forLanBir08",
+			"forLanBir09",
+			"forLanBir10",
+			"forLanBir11",
+			"forLanBir12",
+			"forLanBir13"
+		]
+	},
+	"forestWillowTrees" : {
+		"biome" : {
+			"terrain" : "forest",
+			"objectType" : "tree"
+		},
+		"templates" : [
+			"forWilTre00",
+			"forWilTre01",
+			"forWilTre02",
+			"forWilTre03",
+			"forWilTre04",
+			"forWilTre05",
+			"forWilTre06",
+			"forWilTre07",
+			"forWilTre08",
+			"forWilTre09",
+			"forWilTre10"
+		]
+	}
+}

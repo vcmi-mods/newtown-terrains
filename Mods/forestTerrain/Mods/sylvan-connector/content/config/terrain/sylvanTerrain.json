@@ -1,0 +1,7 @@
+{
+	"sylvan-town:sylvan" : {
+		"nativeTerrain" : [
+			"newtown-terrains.forestterrain:forest"
+		]
+	}
+}

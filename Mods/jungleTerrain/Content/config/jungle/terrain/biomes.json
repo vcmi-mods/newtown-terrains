@@ -1,0 +1,197 @@
+{
+	"jungleFlowers" : {
+		"biome" : {
+			"terrain" : "jungle",
+			"objectType" : "plant"
+		},
+		"templates" : [
+			"junLanFlo1",
+			"junLanFlo2",
+			"junLanFlo3",
+			"junLanFlo4",
+			"junLanFlo5",
+			"junLanFlo6",
+			"junLanFlo7",
+			"junLanFlo8",
+			"junLanFlo9",
+			"junLanFlo10",
+			"junLanFlo11",
+			"junLanFlo12",
+			"junLanFlo13",
+			"junLanFlo14",
+			"junLanFlo15",
+			"junLanFlo17",
+			"junLanFlo18",
+			"junLanFlo19",
+			"junLanFlo20"
+		]
+	},
+	"jungleLakes" : {
+		"biome" : {
+			"terrain" : "jungle",
+			"objectType" : "lake"
+		},
+		"templates" : [
+			"junLanLak00",
+			"junLanLak01",
+			"junLanLak02"
+		]
+	},
+	"jungleMountains" : {
+		"biome" : {
+			"terrain" : "jungle",
+			"objectType" : "mountain"
+		},
+		"templates" : [
+			"ju1",
+			"ju2",
+			"ju3",
+			"ju4",
+			"ju5",
+			"ju6",
+			"ju7"
+		]
+	},
+	"jungleMushrooms" : {
+		"biome" : {
+			"terrain" : "jungle",
+			"objectType" : "plant"
+		},
+		"templates" : [
+			"junLanMus01",
+			"junLanMus02",
+			"junLanMus03",
+			"junLanMus04",
+			"junLanMus05",
+			"junLanMus06"
+		]
+	},
+	"jungleOakTrees" : {
+		"biome" : {
+			"terrain" : "jungle",
+			"objectType" : "tree"
+		},
+		"templates" : [
+			"juLanOak00",
+			"juLanOak01",
+			"juLanOak02",
+			"juLanOak03",
+			"juLanOak04",
+			"juLanOak05",
+			"juLanOak06",
+			"juLanOak07",
+			"juLanOak08",
+			"juLanOak09",
+			"juLanOak10",
+			"juLanOak11"
+		]
+	},
+	"jungleRocks" : {
+		"biome" : {
+			"terrain" : "jungle",
+			"objectType" : "rock"
+		},
+		"templates" : [
+			"jungle_rocks0",
+			"jungle_rocks1",
+			"jungle_rocks2",
+			"jungle_rocks3",
+			"jungle_rocks4",
+			"jungle_rocks5",
+			"jungle_rocks6",
+			"jungle_rocks7",
+			"jungle_rocks8",
+			"jungle_rocks9",
+			"jungle_rocks10",
+			"jungle_rocks11",
+			"jungle_rocks12",
+			"jungle_rocks13",
+			"jungle_rocks14",
+			"jungle_rocks15"
+		]
+	},
+	"jungleShrubs" : {
+		"biome" : {
+			"terrain" : "jungle",
+			"objectType" : "plant"
+		},
+		"templates" : [
+			"junLanShr01",
+			"junLanShr02",
+			"junLanShr03",
+			"junLanShr04",
+			"junLanShr05",
+			"junLanShr06",
+			"junLanShr07",
+			"junLanShr08",
+			"junLanShr09",
+			"junLanShr10",
+			"junLanShr11",
+			"junLanShr12",
+			"junLanShr13",
+			"junLanShr14",
+			"junLanShr15",
+			"junLanShr16"
+		]
+	},
+	"jungleStump" : {
+		"biome" : {
+			"terrain" : "jungle",
+			"objectType" : "plant"
+		},
+		"templates" : [
+			"junLanStu01",
+			"junLanStu02",
+			"junLanStu03",
+			"junLanStu04",
+			"junLanStu05",
+			"junLanStu06"
+		]
+	},
+	"jungleSwaleHill" : {
+		"biome" : {
+			"terrain" : "jungle",
+			"objectType" : "rock"
+		},
+		"templates" : [
+			"junHilLan01",
+			"junHilLan02",
+			"junHilLan03",
+			"junHilLan04",
+			"junHilLan05",
+			"junHilLan06",
+			"junHilLan07",
+			"junHilLan08",
+			"junHilLan09",
+			"junHilLan10",
+			"junHilLan11",
+			"junHilLan12"
+		]
+	},
+	"jungleTrees" : {
+		"biome" : {
+			"terrain" : "jungle",
+			"objectType" : "tree"
+		},
+		"templates" : [
+			"jungleFSWG0045",
+			"jungleFSWG0046",
+			"jungleFSWG0047",
+			"jungleFSWG0048",
+			"jungleFSWG0049",
+			"jungleFSWG0050",
+			"jungleFSWG0088",
+			"jungleFSWG0089",
+			"jungleFSWG0090",
+			"jungleFSWG0091",
+			"jungleFSWG0092",
+			"jungleFSWG0093",
+			"jungleFSWG0094",
+			"jungleFSWG0095",
+			"jungleFSWG0096",
+			"jungleFSWG0097",
+			"jungleFSWG0098",
+			"jungleFSWG0099"
+		]
+	}
+}

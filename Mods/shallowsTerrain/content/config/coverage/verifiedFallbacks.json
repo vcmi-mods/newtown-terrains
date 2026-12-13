@@ -1,0 +1,37 @@
+{
+	"core:corpse": {
+		"types": {
+			"corpse": {
+				"templates": {
+					"ntShallowsCorpseFallback": {
+						"animation": "AVXskds0.def",
+						"mask": [
+							"VA"
+						],
+						"allowedTerrains": [
+							"shallows"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:abandonedMine": {
+		"types": {
+			"mine": {
+				"templates": {
+					"ntShallowsAbandonedMineFallback": {
+						"animation": "AVXamSu.def",
+						"mask": [
+							"VVVV",
+							"VBAB"
+						],
+						"allowedTerrains": [
+							"shallows"
+						]
+					}
+				}
+			}
+		}
+	}
+}

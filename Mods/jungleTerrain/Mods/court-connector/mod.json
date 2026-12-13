@@ -1,0 +1,16 @@
+{
+	"name" : "Court connector",
+	"description" : "Allows the Court faction to treat Jungle as its native terrain.",
+	"modType" : "Compatibility",
+	"author" : "",
+	"version" : "1.0",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"depends" : [
+		"old-court-town"
+	],
+	"factions" : [
+		"config/terrain/courtTerrain.json"
+	]
+}

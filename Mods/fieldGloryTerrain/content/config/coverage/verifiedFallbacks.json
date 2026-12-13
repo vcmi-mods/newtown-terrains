@@ -1,0 +1,38 @@
+{
+	"core:sign": {
+		"types": {
+			"object": {
+				"templates": {
+					"ntFieldGlorySignFallback": {
+						"animation": "AVXsnds0.def",
+						"mask": [
+							"A"
+						],
+						"allowedTerrains": [
+							"fieldGlory"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:abandonedMine": {
+		"types": {
+			"mine": {
+				"templates": {
+					"ntFieldGloryAbandonedMineFallback": {
+						"animation": "AVXamRo.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"BAB"
+						],
+						"allowedTerrains": [
+							"fieldGlory"
+						]
+					}
+				}
+			}
+		}
+	}
+}

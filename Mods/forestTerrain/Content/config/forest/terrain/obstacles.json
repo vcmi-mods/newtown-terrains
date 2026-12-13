@@ -1,0 +1,195 @@
+{
+	"forestObstacle19" : {
+		"allowedTerrains" : [
+			"forest"
+		],
+		"width" : 2,
+		"height" : 1,
+		"blockedTiles" : [
+			0,
+			1
+		],
+		"animation" : "ObGLg01.def",
+		"absolute" : false
+	},
+	"forestObstacle21" : {
+		"allowedTerrains" : [
+			"forest"
+		],
+		"width" : 1,
+		"height" : 1,
+		"blockedTiles" : [
+			0
+		],
+		"animation" : "ObGSt01.def",
+		"absolute" : false
+	},
+	"forestObstacle34" : {
+		"allowedTerrains" : [
+			"forest"
+		],
+		"width" : 2,
+		"height" : 2,
+		"blockedTiles" : [
+			0
+		],
+		"animation" : "ObSwS01.def",
+		"foreground" : true,
+		"absolute" : false
+	},
+	"forestObstacle35" : {
+		"allowedTerrains" : [
+			"forest"
+		],
+		"width" : 8,
+		"height" : 3,
+		"blockedTiles" : [
+			-10,
+			-11,
+			-12,
+			-13,
+			-14,
+			-15,
+			-16
+		],
+		"animation" : "ObSwS02.def",
+		"absolute" : false
+	},
+	"forestObstacle36" : {
+		"allowedTerrains" : [
+			"forest"
+		],
+		"width" : 2,
+		"height" : 1,
+		"blockedTiles" : [
+			0,
+			1
+		],
+		"animation" : "ObSwS03.def",
+		"foreground" : true,
+		"absolute" : false
+	},
+	"forestObstacle37" : {
+		"allowedTerrains" : [
+			"forest"
+		],
+		"width" : 3,
+		"height" : 1,
+		"blockedTiles" : [
+			0,
+			1,
+			2
+		],
+		"animation" : "ObSwS04.def",
+		"foreground" : true,
+		"absolute" : false
+	},
+	"forestObstacle38" : {
+		"allowedTerrains" : [
+			"forest"
+		],
+		"width" : 5,
+		"height" : 4,
+		"blockedTiles" : [
+			-13,
+			-14,
+			-15,
+			-16,
+			-30,
+			-31,
+			-32,
+			-33
+		],
+		"animation" : "ObSwS11b.def",
+		"absolute" : false
+	},
+	"forestObstacle39" : {
+		"allowedTerrains" : [
+			"forest"
+		],
+		"width" : 4,
+		"height" : 3,
+		"blockedTiles" : [
+			-16,
+			-17,
+			-31,
+			-32,
+			-33,
+			-34
+		],
+		"animation" : "ObSwS13a.def",
+		"absolute" : false
+	},
+	"forestObstacle109" : {
+		"allowedTerrains" : [
+			"forest"
+		],
+		"width" : 300,
+		"height" : 170,
+		"blockedTiles" : [
+			40,
+			41,
+			58,
+			59,
+			74,
+			75,
+			92,
+			93,
+			109,
+			110,
+			111,
+			127,
+			128,
+			129,
+			130
+		],
+		"animation" : "ObSwL15.pcx",
+		"absolute" : true
+	},
+	"forestObstacle110" : {
+		"allowedTerrains" : [
+			"forest"
+		],
+		"width" : 278,
+		"height" : 171,
+		"blockedTiles" : [
+			43,
+			60,
+			61,
+			77,
+			93,
+			94,
+			95,
+			109,
+			110,
+			126,
+			127
+		],
+		"animation" : "ObSwL14.pcx",
+		"absolute" : true
+	},
+	"forestObstacle111" : {
+		"allowedTerrains" : [
+			"forest"
+		],
+		"width" : 256,
+		"height" : 254,
+		"blockedTiles" : [
+			74,
+			75,
+			76,
+			77,
+			91,
+			92,
+			93,
+			94,
+			95,
+			109,
+			110,
+			111,
+			112
+		],
+		"animation" : "ObSwL22.pcx",
+		"absolute" : true
+	}
+}

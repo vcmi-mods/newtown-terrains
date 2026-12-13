@@ -1,0 +1,26 @@
+{
+	"core:redwoodObservatory" : {
+		"types" : {
+			"redwoodObservatory" : {
+				"templates" : {
+					"heatherThicketObservatoryFallback" : {
+						"animation" : "avxredw.def",
+						"visitableFrom" : [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask" : [
+							"VV",
+							"VV",
+							"VA"
+						],
+						"allowedTerrains" : [
+							"heatherThicket"
+						]
+					}
+				}
+			}
+		}
+	}
+}

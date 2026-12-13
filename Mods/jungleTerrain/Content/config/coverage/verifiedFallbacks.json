@@ -1,0 +1,57 @@
+{
+	"core:treeOfKnowledge": {
+		"types": {
+			"treeOfKnowledge": {
+				"templates": {
+					"ntJungleTreeOfKnowledgeFallback": {
+						"animation": "AVXtrek0.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAV"
+						],
+						"allowedTerrains": [
+							"jungle"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:mysticalGarden": {
+		"types": {
+			"mysticalGarden": {
+				"templates": {
+					"ntJungleMysticalGardenFallback": {
+						"animation": "AVTmyst0.def",
+						"mask": [
+							"VVV",
+							"BAB"
+						],
+						"allowedTerrains": [
+							"jungle"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:magicWell": {
+		"types": {
+			"magicWell": {
+				"templates": {
+					"ntJungleMagicWellFallback": {
+						"animation": "AVXwelg0.def",
+						"mask": [
+							"VV",
+							"VA"
+						],
+						"allowedTerrains": [
+							"jungle"
+						]
+					}
+				}
+			}
+		}
+	}
+}

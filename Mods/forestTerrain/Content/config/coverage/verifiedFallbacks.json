@@ -1,0 +1,131 @@
+{
+	"core:gardenOfRevelation": {
+		"types": {
+			"gardenOfRevelation": {
+				"templates": {
+					"ntqa09cForestGardenOfRevelation": {
+						"animation": "AVSgrdn0.def",
+						"mask": [
+							"VV",
+							"VA"
+						],
+						"allowedTerrains": [
+							"forest"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:treeOfKnowledge": {
+		"types": {
+			"treeOfKnowledge": {
+				"templates": {
+					"ntForestTreeOfKnowledgeFallback": {
+						"animation": "AVXtrek0.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAV"
+						],
+						"allowedTerrains": [
+							"forest"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:mysticalGarden": {
+		"types": {
+			"mysticalGarden": {
+				"templates": {
+					"ntForestMysticalGardenFallback": {
+						"animation": "AVTmyst0.def",
+						"mask": [
+							"VVV",
+							"BAB"
+						],
+						"allowedTerrains": [
+							"forest"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:magicWell": {
+		"types": {
+			"magicWell": {
+				"templates": {
+					"ntForestMagicWellFallback": {
+						"animation": "AVXwelg0.def",
+						"mask": [
+							"VV",
+							"VA"
+						],
+						"allowedTerrains": [
+							"forest"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:faerieRing": {
+		"types": {
+			"faerieRing": {
+				"templates": {
+					"ntqa09cForestFaerieRing": {
+						"animation": "AVSring0.def",
+						"mask": [
+							"VVV",
+							"VAB"
+						],
+						"allowedTerrains": [
+							"forest"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:fountainOfYouth": {
+		"types": {
+			"fountainOfYouth": {
+				"templates": {
+					"ntForestFountainOfYouthFallback": {
+						"animation": "AVXfyth0.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VBA"
+						],
+						"allowedTerrains": [
+							"forest"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:magicSpring": {
+		"types": {
+			"magicSpring": {
+				"templates": {
+					"ntForestMagicSpringFallback": {
+						"animation": "AVXmags0.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAA"
+						],
+						"allowedTerrains": [
+							"forest"
+						]
+					}
+				}
+			}
+		}
+	}
+}
