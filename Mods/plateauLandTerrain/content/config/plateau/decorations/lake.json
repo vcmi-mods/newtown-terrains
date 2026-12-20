@@ -2,7 +2,9 @@
 	"core:lake" : {
 		"types" : {
 			"plLakes" : {
-				"compatibilityIdentifiers" : [ "hotaHLakes" ],
+				"compatibilityIdentifiers" : [
+					"hotaHLakes"
+				],
 				"name" : "Lake",
 				"templates" : {
 					"plLake1" : {

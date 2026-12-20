@@ -25,7 +25,9 @@
 	"core:subterraneanGate" : {
 		"types" : {
 			"object" : {
-				"compatibilityIdentifiers" : [ "subterraneanGate" ],
+				"compatibilityIdentifiers" : [
+					"subterraneanGate"
+				],
 				"templates" : {
 					"iceCaveGate" : {
 						"animation" : "ice object/FSNF0001",
@@ -243,7 +245,9 @@
 	"core:witchHut" : {
 		"types" : {
 			"witchHut" : {
-				"compatibilityIdentifiers" : [ "object" ],
+				"compatibilityIdentifiers" : [
+					"object"
+				],
 				"templates" : {
 					"iceWitchhut" : {
 						"animation" : "ice object/IceWitchhut",

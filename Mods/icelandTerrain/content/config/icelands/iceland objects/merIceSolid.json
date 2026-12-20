@@ -4,7 +4,9 @@
 		"handler" : "configurable",
 		"types" : {
 			"icMerIceSolid" : {
-				"compatibilityIdentifiers" : [ "starFlake" ],
+				"compatibilityIdentifiers" : [
+					"starFlake"
+				],
 				"name" : "Solid Mercury",
 				"rmg" : {
 					"value" : 1000,
