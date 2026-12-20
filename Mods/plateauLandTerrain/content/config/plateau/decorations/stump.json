@@ -2,6 +2,7 @@
 	"core:stump" : {
 		"types" : {
 			"plStump" : {
+				"compatibilityIdentifiers" : [ "stump" ],
 				"name" : "Stump",
 				"templates" : {
 					"plStump4" : {
